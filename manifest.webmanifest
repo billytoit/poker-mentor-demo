@@ -1,0 +1,17 @@
+{
+  "name": "Póker Mentor",
+  "short_name": "Póker Mentor",
+  "description": "Noches de póker en el club, con un mentor que te enseña a jugar.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120904",
+  "theme_color": "#120904",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
